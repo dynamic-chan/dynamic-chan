@@ -29,7 +29,7 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_17-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white)
 
-**[서비스 바로가기 →](https://dynamic-share.duckdns.org)** &nbsp;<sub>화면 속 인물·금액은 가상 데이터예요</sub>
+**[서비스 바로가기 →](https://dynamic-share.duckdns.org)** &nbsp;·&nbsp; **[코드 보기 →](https://github.com/dynamic-chan/share-budget)** &nbsp;<sub>화면 속 인물·금액은 가상 데이터예요</sub>
 
 <br/>
 
@@ -49,7 +49,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Android](https://img.shields.io/badge/Android_먼저-3DDC84?style=flat-square&logo=android&logoColor=white)
 
-<sub>Play 스토어 출시 준비 중 · 위 이미지는 개념 예시</sub>
+<sub>Play 스토어 출시 준비 중 · 위 이미지는 개념 예시 · <a href="https://github.com/dynamic-chan/kbfit">코드 보기 →</a></sub>
 
 <br/>
 
@@ -62,4 +62,4 @@
 | **Mobile** | ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-149ECA?style=flat-square&logo=react&logoColor=white) |
 | **Infra** | ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white) ![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
-<sub>프로젝트 저장소는 비공개로 운영하고 있어요.</sub>
+<sub>같이가·KBFit 저장소는 코드를 공개하고 있어요. 나머지 프로젝트는 비공개로 운영 중이에요.</sub>
